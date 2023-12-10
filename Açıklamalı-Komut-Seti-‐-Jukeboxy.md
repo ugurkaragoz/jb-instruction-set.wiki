@@ -1,4 +1,4 @@
-Bu komut seti, Laravel projenizi Amazon Linux sunucunuzda ayağa kaldırmanız için adım adım talimatlar içermektedir. Bu komut seti, verilen detaylar ve gereksinimler doğrultusunda oluşturulmuştur. Lütfen detayları projenize uygun olarak güncelleyin.
+Bu komut setini Amazon Linux sunucusunda kullanabilirsiniz. Bu örnek komut seti, Laravel projesini kurmak için temel adımları içermektedir. Ancak, özel ihtiyaçlarınıza göre düzenlemeler yapmanız gerekebilir.
 
 **1. Sunucu Gereksinimleri:**
 
@@ -75,4 +75,4 @@ sudo nano /etc/httpd/conf.d/jukeboxy.conf
 sudo systemctl restart httpd
 ```
 
-Bu adımları uyguladıktan sonra, Laravel proje dosyanız başarıyla sunucunuzda çalışmalıdır. Not: Güvenlik ve performans açısından, gerçek bir ortamda kullanmadan önce dikkatlice incelemeniz ve gerekirse ayarlamalar yapmanız önemlidir.
+Bu komut seti, genel bir rehber niteliğindedir ve spesifik ihtiyaçlarınıza göre uyarlamalar yapmanız gerekebilir. Örneğin, veritabanı kullanıcı adı, şifresi ve diğer konfigürasyon ayarları gibi. Ayrıca, güvenlik önlemleri almayı ve üretim ortamında gerekli optimizasyonları yapmayı unutmayın.
