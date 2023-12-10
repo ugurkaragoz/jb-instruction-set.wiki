@@ -33,9 +33,6 @@ composer install
 # Ortam dosyasını kopyalama ve düzenleme
 cp .env.example .env
 nano .env  # MySQL bilgilerini ve diğer ayarları güncelle
-
-# Uygulama anahtarını oluştur
-php artisan key:generate
 ```
 
 **3. Veritabanı Ayarları:**
