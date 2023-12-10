@@ -1,4 +1,4 @@
-Bu komut setini Amazon Linux sunucusunda kullanabilirsiniz. Bu örnek komut seti, Laravel projesini kurmak için temel adımları içermektedir. Ancak, özel ihtiyaçlarınıza göre düzenlemeler yapmanız gerekebilir.
+Bu örnek komut setini, bir Laravel projesini Amazon Linux sunucusunda kurmak için kullanabilirsiniz. Bu set, temel adımları içermektedir. İhtiyaçlarınıza göre düzenlemeler yapmanız gerekebilir.
 
 **1. Sunucu Gereksinimleri:**
 
